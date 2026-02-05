@@ -1,0 +1,49 @@
+{
+  "language": "es",
+  "supported_languages": ["es", "en", "pt"],
+  "project_root": "..",
+  "output_dir": "./docs",
+  "task_mode": "agent",
+  "auto_complete_scaffold": false,
+  "export": {
+    "docx_filename": "documentation.docx",
+    "combined_markdown": "_combined.md",
+    "toc": true
+  },
+  "exclude_dirs": [
+    "node_modules",
+    "vendor",
+    ".git",
+    ".superdoc",
+    "storage",
+    "logs",
+    "dist",
+    "build",
+    ".cache"
+  ],
+  "exclude_files": [
+    "*.lock",
+    "*.log",
+    ".env",
+    ".env.*"
+  ],
+  "file_extensions": {
+    "javascript": [".js", ".mjs", ".cjs"],
+    "typescript": [".ts", ".tsx"],
+    "vue": [".vue"],
+    "php": [".php"],
+    "python": [".py"],
+    "html": [".html", ".htm"],
+    "css": [".css", ".scss", ".sass", ".less"],
+    "json": [".json"],
+    "markdown": [".md"],
+    "shell": [".sh", ".bash"],
+    "yaml": [".yml", ".yaml"]
+  },
+  "templates": {
+    "folder": "folder-doc.md",
+    "file": "file-doc.md",
+    "technology": "tech-doc.md",
+    "overview": "overview-doc.md"
+  }
+}

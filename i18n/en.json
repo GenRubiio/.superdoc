@@ -1,0 +1,69 @@
+{
+  "system": {
+    "name": "SuperDoc - Automatic Documentation System",
+    "version": "1.0.0",
+    "starting": "Starting documentation system...",
+    "finished": "Documentation completed",
+    "error": "Error",
+    "warning": "Warning",
+    "info": "Information"
+  },
+  "tasks": {
+    "pending": "Pending",
+    "in_progress": "In Progress",
+    "completed": "Completed",
+    "failed": "Failed",
+    "skipped": "Skipped",
+    "new_task": "New task created",
+    "task_completed": "Task completed",
+    "remaining": "Remaining tasks",
+    "total": "Total tasks"
+  },
+  "scan": {
+    "scanning": "Scanning project...",
+    "folder_found": "Folder found",
+    "file_found": "File found",
+    "generating_tasks": "Generating task list...",
+    "scan_complete": "Scan complete"
+  },
+  "tech": {
+    "detecting": "Detecting technologies...",
+    "found": "Technology detected",
+    "frameworks": "Frameworks",
+    "languages": "Languages",
+    "databases": "Databases",
+    "tools": "Tools"
+  },
+  "docs": {
+    "generating": "Generating documentation...",
+    "folder_doc": "Documenting folder",
+    "file_doc": "Documenting file",
+    "overview": "General Overview",
+    "structure": "Project Structure",
+    "dependencies": "Dependencies",
+    "api_endpoints": "API Endpoints",
+    "components": "Components",
+    "functions": "Functions",
+    "classes": "Classes",
+    "description": "Description",
+    "usage": "Usage",
+    "parameters": "Parameters",
+    "returns": "Returns",
+    "example": "Example"
+  },
+  "templates": {
+    "folder_title": "Folder Documentation",
+    "file_title": "File Documentation",
+    "tech_title": "Project Technologies",
+    "overview_title": "Project Overview",
+    "table_of_contents": "Table of Contents",
+    "last_updated": "Last updated"
+  },
+  "prompts": {
+    "analyze_folder": "Analyze the following folder and generate detailed documentation:",
+    "analyze_file": "Analyze the following file and generate detailed documentation:",
+    "describe_purpose": "Describe the purpose of this",
+    "list_exports": "List the main exports",
+    "explain_logic": "Explain the main logic"
+  }
+}

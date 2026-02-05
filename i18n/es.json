@@ -1,0 +1,69 @@
+{
+  "system": {
+    "name": "SuperDoc - Sistema de Documentación Automática",
+    "version": "1.0.0",
+    "starting": "Iniciando sistema de documentación...",
+    "finished": "Documentación completada",
+    "error": "Error",
+    "warning": "Advertencia",
+    "info": "Información"
+  },
+  "tasks": {
+    "pending": "Pendiente",
+    "in_progress": "En progreso",
+    "completed": "Completada",
+    "failed": "Fallida",
+    "skipped": "Omitida",
+    "new_task": "Nueva tarea creada",
+    "task_completed": "Tarea completada",
+    "remaining": "Tareas restantes",
+    "total": "Total de tareas"
+  },
+  "scan": {
+    "scanning": "Escaneando proyecto...",
+    "folder_found": "Carpeta encontrada",
+    "file_found": "Archivo encontrado",
+    "generating_tasks": "Generando lista de tareas...",
+    "scan_complete": "Escaneo completado"
+  },
+  "tech": {
+    "detecting": "Detectando tecnologías...",
+    "found": "Tecnología detectada",
+    "frameworks": "Frameworks",
+    "languages": "Lenguajes",
+    "databases": "Bases de datos",
+    "tools": "Herramientas"
+  },
+  "docs": {
+    "generating": "Generando documentación...",
+    "folder_doc": "Documentando carpeta",
+    "file_doc": "Documentando archivo",
+    "overview": "Resumen general",
+    "structure": "Estructura del proyecto",
+    "dependencies": "Dependencias",
+    "api_endpoints": "Endpoints de API",
+    "components": "Componentes",
+    "functions": "Funciones",
+    "classes": "Clases",
+    "description": "Descripción",
+    "usage": "Uso",
+    "parameters": "Parámetros",
+    "returns": "Retorna",
+    "example": "Ejemplo"
+  },
+  "templates": {
+    "folder_title": "Documentación de Carpeta",
+    "file_title": "Documentación de Archivo",
+    "tech_title": "Tecnologías del Proyecto",
+    "overview_title": "Visión General del Proyecto",
+    "table_of_contents": "Tabla de Contenidos",
+    "last_updated": "Última actualización"
+  },
+  "prompts": {
+    "analyze_folder": "Analiza la siguiente carpeta y genera documentación detallada:",
+    "analyze_file": "Analiza el siguiente archivo y genera documentación detallada:",
+    "describe_purpose": "Describe el propósito de este",
+    "list_exports": "Lista las exportaciones principales",
+    "explain_logic": "Explica la lógica principal"
+  }
+}
